@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+:root{ --bg:#fafafa; --card:#fff; --muted:#8a8a8a; --accent:#262626; --primary:#0095f6; }
+*{box-sizing:border-box;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial}
+body{margin:0;background:var(--bg);color:#111}
+.ig-navbar{background:#fff;border-bottom:1px solid #e6e6e6;padding:10px 0;position:sticky;top:0;z-index:40}
+.ig-navbar .ig-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:700;font-size:18px;color:var(--accent)}
+.ig-search{border:1px solid #eee;padding:8px 12px;border-radius:8px;width:360px}
+.ig-layout{max-width:1100px;margin:20px auto;display:grid;grid-template-columns:280px 1fr 300px;gap:20px}
+.left .card, .right .card{border-radius:8px;background:var(--card);box-shadow:0 6px 20px rgba(0,0,0,0.03)}
+.avatar{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#f0f2f5,#fff);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--primary)}
+.avatar.large{width:80px;height:80px;font-size:26px}
+.story-carousel{display:flex;gap:12px;overflow:auto}
+.story{display:flex;flex-direction:column;align-items:center;width:80px}
+.story-circle{width:64px;height:64px;border-radius:50%;background:linear-gradient(45deg,#ffecd2,#fcb69f);display:flex;align-items:center;justify-content:center;font-weight:700}
+.post{border-radius:10px;overflow:hidden;background:var(--card);box-shadow:0 6px 18px rgba(0,0,0,0.03)}
+.post-media img{width:100%;display:block}
+.post-header{border-bottom:1px solid #f3f3f3}
+.feed{min-height:70vh}
+.post .p-3{padding:16px}
+.profile-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.grid-item img{width:100%;height:200px;object-fit:cover;border-radius:6px}
+.auth-shell{display:flex;align-items:center;justify-content:center;min-height:70vh}
+.auth-card{background:var(--card);padding:24px;border-radius:8px;box-shadow:0 8px 30px rgba(0,0,0,0.04);width:360px}
+.chat-window{height:360px;overflow:auto;background:var(--card);padding:12px;border-radius:10px}
+.message{display:inline-block;padding:10px 12px;border-radius:20px;margin:6px 0;max-width:70%}
+.message.me{background:var(--primary);color:#fff;align-self:flex-end}
+.message.other{background:#f1f1f1}
+.btn-like{background:transparent;border:1px solid transparent;font-size:16px}
+.btn-like.liked{color:#e74c3c;transform:scale(1.1)}
+@media (max-width: 980px){ .ig-layout{grid-template-columns:1fr;padding:12px} .right{display:none} .left{display:none} .profile-grid{grid-template-columns:repeat(2,1fr)} }
